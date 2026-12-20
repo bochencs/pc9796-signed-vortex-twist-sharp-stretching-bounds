@@ -1,0 +1,7 @@
+Angular, radial, threshold, annular and kernel constants verified.
+Positive-part optimizer and 630 objective comparisons verified.
+Central curl and divergence of arbitrary smooth azimuthal fields verified.
+Mean 23/12 - 9*log(3)/16 1.298697254290855
+Second moment 124/45 2.755555555555556
+Objective -1/20 + log(3) 1.048612288668110
+Cap threshold and closed-form example checked.
